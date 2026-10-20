@@ -232,7 +232,7 @@ def divisor_sigma(n: int, x: int = 0) -> int:
 
 
 def factorise(n: int, known_primes: Iterable[int] = ()) -> dict[int, int]:
-    if not known_primes:
+    if hasattr(known_primes, "__len__") and not known_primes:
         known_primes = primes()
 
     factors = {}

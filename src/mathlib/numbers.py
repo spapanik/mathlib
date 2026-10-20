@@ -17,7 +17,7 @@ def typed_pow(base: T, exponent: int) -> T:
     if exponent < 0:
         msg = "Exponent must be non-negative"
         raise ValueError(msg)
-    return cast("T", base**exponent)  # ty: ignore[unsupported-operator]
+    return cast("T", base**exponent)
 
 
 def gcd(*integers: int) -> int:

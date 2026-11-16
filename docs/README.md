@@ -29,7 +29,7 @@ used when there is no other option.
 [licence_url]: https://mathlib.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/mathlib/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/mathlib
-[readthedocs_badge]: https://readthedocs.org/projects/mathlib/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/mathlib/badge/?version=latest
 [readthedocs_url]: https://mathlib.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/mathlib
 [pypi_url]: https://pypi.org/project/mathlib

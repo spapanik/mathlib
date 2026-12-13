@@ -4,6 +4,7 @@ content:
   include:
     - src: ../LICENSE.md
       as: LICENSE.md
+
   nav:
     - Home: README.md
     - Installation: installation.md

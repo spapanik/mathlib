@@ -14,6 +14,29 @@
 `mathlib` is a maths library written in pure python, so that it can be
 used when there is no other option.
 
+## Installation
+
+Use Python 3.11 or newer. In your virtual environment, run
+
+```console
+$ python -m pip install mathlib
+```
+
+## Usage
+
+Count the ways to choose three items from ten with `binomial`.
+To read the first eight terms of the Fibonacci sequence, use
+`islice` to limit the infinite iterator returned by `fibonacci_numbers`.
+
+```python
+from itertools import islice
+
+from mathlib.numbers import binomial, fibonacci_numbers
+
+print(binomial(10, 3))  # 120
+print(list(islice(fibonacci_numbers(), 8)))  # [0, 1, 1, 2, 3, 5, 8, 13]
+```
+
 ## Links
 
 - [Documentation]

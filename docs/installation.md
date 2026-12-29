@@ -24,8 +24,7 @@ dependencies = [
 
 ## Python Version Requirement
 
-Please note that `mathlib` requires Python 3.10 or higher. If you're not using uv,
-please ensure that you have such a version installed in your system.
+`mathlib` requires Python 3.11 or higher.
 
 [uv]: https://github.com/astral-sh/uv
 [PEP 621]: https://peps.python.org/pep-0621/
